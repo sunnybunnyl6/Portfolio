@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clover Creative | Digital Design & Web Development</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">🍀 Clover Creative</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#how-to-order">How to Order</a>
+        <a href="#contact" class="nav-cta">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Available for Commissions • 48h Turnaround</span>
+      <h1>Clover Creative</h1>
+      <p class="subtitle">Digital Design &amp; Web Development • Thumbnails • Wallpapers • Websites &amp; Bots</p>
+      <p class="hero-desc">
+        I combine eye-catching graphic design with clean code—specializing in YouTube thumbnails, aesthetic collage wallpapers, custom websites, and Discord bots.
+      </p>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section id="portfolio" class="section">
+    <div class="container">
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-subtitle">Click any project to view it larger.</p>
+
+      <!-- Filter Buttons -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wallpapers">Wallpapers &amp; Collages</button>
+        <button class="filter-btn" data-filter="thumbnails">Thumbnails</button>
+        <button class="filter-btn" data-filter="code">Code Projects</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid">
+        <!-- ITEM 1: Replace src with your collage image (e.g., images/collage1.png) -->
+        <div class="portfolio-card" data-category="wallpapers">
+          <div class="placeholder-box">Drop Collage 1 Here<br><small>images/collage1.png</small></div>
+          <div class="card-info">
+            <span class="tag">Wallpaper / Collage</span>
+            <h3>Sage Green Aesthetic Board</h3>
+          </div>
+        </div>
+
+        <!-- ITEM 2: Replace src with your 2nd collage image -->
+        <div class="portfolio-card" data-category="wallpapers">
+          <div class="placeholder-box">Drop Collage 2 Here<br><small>images/collage2.png</small></div>
+          <div class="card-info">
+            <span class="tag">Wallpaper / Collage</span>
+            <h3>2027 Vision Board Collage</h3>
+          </div>
+        </div>
+
+        <!-- ITEM 3: Replace with a sample YouTube thumbnail (16:9) -->
+        <div class="portfolio-card" data-category="thumbnails">
+          <div class="placeholder-box">Drop Thumbnail 1 Here<br><small>images/thumb1.png</small></div>
+          <div class="card-info">
+            <span class="tag">YouTube Thumbnail</span>
+            <h3>Gaming / Night Drive Thumbnail</h3>
+          </div>
+        </div>
+
+        <!-- ITEM 4: Replace with another sample thumbnail -->
+        <div class="portfolio-card" data-category="thumbnails">
+          <div class="placeholder-box">Drop Thumbnail 2 Here<br><small>images/thumb2.png</small></div>
+          <div class="card-info">
+            <span class="tag">YouTube Thumbnail</span>
+            <h3>High-Contrast Creator Thumbnail</h3>
+          </div>
+        </div>
+
+        <!-- ITEM 5: Replace with a screenshot of your code or bot -->
+        <div class="portfolio-card" data-category="code">
+          <div class="placeholder-box">Drop Web Screenshot Here<br><small>images/web1.png</small></div>
+          <div class="card-info">
+            <span class="tag">HTML / CSS / JS</span>
+            <h3>Custom Creator Link-in-Bio Page</h3>
+          </div>
+        </div>
+
+        <!-- ITEM 6: Replace with a screenshot of a Discord bot or script -->
+        <div class="portfolio-card" data-category="code">
+          <div class="placeholder-box">Drop Bot Screenshot Here<br><small>images/bot1.png</small></div>
+          <div class="card-info">
+            <span class="tag">Python / JavaScript</span>
+            <h3>Custom Community Discord Bot</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Services &amp; Rates</h2>
+      <p class="section-subtitle">Affordable pricing with a reliable 48-hour turnaround.</p>
+
+      <div class="services-grid">
+        <!-- Design Services Card -->
+        <div class="service-box">
+          <h3>🎨 Design Services</h3>
+          <ul class="service-list">
+            <li>
+              <div>
+                <strong>Custom YouTube Thumbnails</strong>
+                <span>48-hour turnaround • Eye-catching layouts</span>
+              </div>
+              <span class="price">$5 – $8</span>
+            </li>
+            <li>
+              <div>
+                <strong>Custom Aesthetic Wallpapers</strong>
+                <span>Phone lock screens, iPad, or Desktop collages</span>
+              </div>
+              <span class="price">$3 – $5</span>
+            </li>
+            <li>
+              <div>
+                <strong>Discord / Social Banners</strong>
+                <span>Clean channel art &amp; profile headers</span>
+              </div>
+              <span class="price">$5</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coding Services Card -->
+        <div class="service-box">
+          <h3>💻 Coding &amp; Web Services</h3>
+          <ul class="service-list">
+            <li>
+              <div>
+                <strong>Custom "Link-in-Bio" or 1-Page Site</strong>
+                <span>Built from scratch with HTML, CSS &amp; JS</span>
+              </div>
+              <span class="price">$15 – $25</span>
+            </li>
+            <li>
+              <div>
+                <strong>Custom Discord Bot</strong>
+                <span>Python or JS • Tickets, commands &amp; moderation</span>
+              </div>
+              <span class="price">$15 – $30</span>
+            </li>
+            <li>
+              <div>
+                <strong>Python Scripts / Minecraft Plugins</strong>
+                <span>Java plugins or automation scripts</span>
+              </div>
+              <span class="price">$15+</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO ORDER SECTION -->
+  <section id="how-to-order" class="section">
+    <div class="container">
+      <h2 class="section-title">How to Order</h2>
+      <p class="section-subtitle">Simple, safe, and fast from start to finish.</p>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Send Your Idea</h3>
+          <p>Message or email me with your video topic, aesthetic vibe, or coding features you need.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Preview First</h3>
+          <p>I’ll send a watermarked sample (for graphics) or live demo (for code) so you can request tweaks.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Final Delivery</h3>
+          <p>Once payment is confirmed, you get the clean full-resolution files or source code immediately.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Click any button below to copy my handle and send a message!</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>📧 Email</h3>
+          <p id="emailText">clovercreativedesigns@gmail.com</p>
+          <button class="btn btn-primary copy-btn" data-copy="clovercreativedesigns@gmail.com">Copy Email</button>
+        </div>
+
+        <div class="contact-card">
+          <h3>💬 Discord</h3>
+          <p id="discordText">YourDiscordUsername</p>
+          <button class="btn btn-primary copy-btn" data-copy="YourDiscordUsername">Copy Discord</button>
+        </div>
+
+        <div class="contact-card">
+          <h3>🟠 Reddit</h3>
+          <p id="redditText">u/YourRedditUsername</p>
+          <button class="btn btn-primary copy-btn" data-copy="u/YourRedditUsername">Copy Reddit</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Clover Creative. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="lightbox">
+    <span class="close-lightbox" id="closeLightbox">&times;</span>
+    <img class="lightbox-content" id="lightboxImg" alt="Expanded portfolio preview">
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
